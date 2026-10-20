@@ -1,3 +1,5 @@
+![Security Notice](https://voiid-studios.github.io/stuff/assets/banner/security_notice_v3.gif)
+
 ![Banner](https://voiid-studios.github.io/stuff/assets/project/TsunamiLib/banner.png)
 
 <p align="center" style="text-align: center;">

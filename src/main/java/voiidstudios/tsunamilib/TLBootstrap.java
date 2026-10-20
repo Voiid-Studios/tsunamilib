@@ -8,6 +8,7 @@ import voiidstudios.tsunamilib.log.JavaLoggerImpl;
 import voiidstudios.tsunamilib.log.LogPrefixStyle;
 import voiidstudios.tsunamilib.log.YALogger;
 import voiidstudios.tsunamilib.managers.ConfigManager;
+import voiidstudios.tsunamilib.platform.BrandJokes;
 import voiidstudios.tsunamilib.platform.ServerInfo;
 import voiidstudios.tsunamilib.update.TLUpdateChecker;
 import voiidstudios.tsunamilib.update.TLUpdateCheckerResult;
@@ -35,6 +36,8 @@ public final class TLBootstrap extends JavaPlugin {
     private boolean firstUpdateCheck = true;
 
     public void onEnable() {
+        boolean firstInstall = !new java.io.File(getDataFolder(), "config.yml").exists();
+
         ConfigManager configManager = new ConfigManager(this);
         configManager.bootstrap();
 
@@ -44,6 +47,7 @@ public final class TLBootstrap extends JavaPlugin {
         yaLogger = new YALogger(new JavaLoggerImpl(Bukkit.getServer().getLogger()), true, TL_PREFIX);
 
         sendConsoleInformationMessage();
+        sendPlatformJoke(firstInstall);
 
         if (Boolean.getBoolean(WE_LOADED_PROPERTY)) {
             sendConsoleReloadWarning();
@@ -180,6 +184,10 @@ public final class TLBootstrap extends JavaPlugin {
                 .build();
 
         box.forEach(yaLogger::info);
+    }
+
+    private void sendPlatformJoke(boolean firstInstall) {
+        BrandJokes.play(ServerInfo.brandName(), firstInstall, yaLogger);
     }
 
     private void sendConsoleReloadWarning() {
