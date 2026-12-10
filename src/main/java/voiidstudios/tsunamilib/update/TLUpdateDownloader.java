@@ -84,7 +84,7 @@ public final class TLUpdateDownloader {
 
             long elapsed = System.currentTimeMillis() - start;
             logger.success("Downloaded update in " + elapsed + "ms!");
-            logger.passiveWarning("TsunamiLib will update from §c" + updateChecker.getCurrentVersion() + "§r to §a" + updateChecker.getLatestVersion() + "§r on the next server restart!");
+            logger.passiveInfo("TsunamiLib will update from §c" + updateChecker.getCurrentVersion() + "§r to §a" + updateChecker.getLatestVersion() + "§r on the next server restart!");
             return true;
         } catch (Exception ex) {
             logger.failure("Failed to download update: " + ex.getMessage());

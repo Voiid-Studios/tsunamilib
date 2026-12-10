@@ -22,7 +22,6 @@ public final class TLBootstrap extends JavaPlugin {
     public String version = getDescription().getVersion();
 
     private static final String WE_LOADED_PROPERTY = "tsunamilib.jvm.loaded";
-    private static final String RELEASES_PAGE_URL = "https://modrinth.com/plugin/tsunami";
 
     private YALogger yaLogger;
     private static final LogPrefixStyle TL_PREFIX = LogPrefixStyle.of("§8[§9TsunamiLib§8] §r", "§e[TsunamiLib] ", "§c[TsunamiLib] ");
@@ -129,8 +128,8 @@ public final class TLBootstrap extends JavaPlugin {
 
         foundNewVersion = latest;
 
-        yaLogger.passiveInfo("Latest version found: §9v" + latest);
-        yaLogger.passiveInfo("Current version: §6v" + version);
+        yaLogger.passiveInfo("Latest version found: §a" + latest);
+        yaLogger.passiveInfo("Current version: §c" + version);
 
         if (context.getConfigManager().isUpdateNotification()) {
             List<String> box = ConsoleBox.builder()
@@ -142,14 +141,14 @@ public final class TLBootstrap extends JavaPlugin {
                     .line("§aCurrent version: §f" + version)
                     .blank()
                     .line("§aDownload it at:")
-                    .line("§f" + RELEASES_PAGE_URL)
+                    .line("§f" + TLUpdateChecker.RELEASES_PAGE_URL)
                     .build();
 
             box.forEach(yaLogger::info);
         }
 
         if (context.getConfigManager().isAutoUpdate()) {
-            yaLogger.process("Auto-update enabled. §bDownloading " + latest + "...");
+            yaLogger.process("Auto-update enabled. §aDownloading " + latest + "...");
             updateDownloader.downloadUpdate();
         }
     }
