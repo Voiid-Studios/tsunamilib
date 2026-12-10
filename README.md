@@ -48,13 +48,14 @@ For developers, TsunamiLib currently provides [JDocs](https://voiidstudios.pages
 
 TsunamiLib is currently used internally by Voiid Studios and is planned to be integrated into additional projects.
 
-| Plugin Name           | Status        | Planned Use                                                      |
-| --------------------- | ------------- | ---------------------------------------------------------------- |
-| [WonderEvents](https://modrinth.com/plugin/wonderevents)          | ✅ Required | Starting with WonderEvents 26.10.0, TsunamiLib is a required dependency.        |
-| Voiid Countdown Timer | ⚠ In Development | Currently being reworked to use TsunamiLib for shared functionality.        |
-| DynamicAPI            | ⚠ Coming Soon | Use TsunamiLib for shared functionality where applicable.        |
-| Waiting Screen        | ❌ Not Planned | Uses a different implementation and does not require TsunamiLib. |
-| QuestMaster           | ❌ Not Planned | Uses a different implementation and does not require TsunamiLib. |
+| Plugin Name                                                | Status            | Planned Use                                                                               |
+| ---------------------------------------------------------- | ----------------- | ----------------------------------------------------------------------------------------- |
+| [ResourceChest](https://modrinth.com/plugin/resourcechest) | ✅ Required      | Starting with ResourceChest 26.12.0, TsunamiLib is a required dependency.                  |
+| [WonderEvents](https://modrinth.com/plugin/wonderevents)   | ✅ Required      | Starting with WonderEvents 26.10.0, TsunamiLib is a required dependency.                   |
+| Voiid Countdown Timer                                      | ⚠ In Development | Currently being reworked to use TsunamiLib for shared functionality.                       |
+| DynamicAPI                                                 | ❌ Not Planned   | DynamicAPI is no longer actively maintained, which means it will never receive TsunamiLib. |
+| Waiting Screen                                             | ❌ Not Planned   | Uses a different implementation and does not require TsunamiLib.                           |
+| QuestMaster                                                | ❌ Not Planned   | Uses a different implementation and does not require TsunamiLib.                           |
 
 ![Divider](https://voiid-studios.github.io/stuff/assets/project/TsunamiLib/divider.png)
 
